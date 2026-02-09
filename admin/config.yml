@@ -1,0 +1,50 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+    files:
+      - label: "Accueil"
+        name: "home"
+        file: "content/pages/home.md"
+        fields:
+          - { label: "Titre", name: "title", widget: "string" }
+          - { label: "Hero image", name: "hero_image", widget: "image", required: false }
+          - { label: "Texte", name: "body", widget: "markdown" }
+
+  - name: "solutions"
+    label: "Solutions"
+    folder: "content/solutions"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titre", name: "title", widget: "string" }
+      - { label: "Catégorie", name: "category", widget: "select", options: ["Naturel intérieur", "Naturel extérieur", "Stabilisé", "Toiture", "Mobilier", "Paysagiste intérieur", "Aménagement", "Entretien & suivi", "Location végétale"] }
+      - { label: "Hero image", name: "hero_image", widget: "image", required: false }
+      - { label: "Texte", name: "body", widget: "markdown" }
+
+  - name: "realisations"
+    label: "Réalisations"
+    folder: "content/realisations"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titre", name: "title", widget: "string" }
+      - { label: "Lieu", name: "place", widget: "string", required: false }
+      - { label: "Tags", name: "tags", widget: "list", default: ["Naturel"] }
+      - { label: "Image", name: "image", widget: "image" }
+      - { label: "Texte", name: "body", widget: "markdown", required: false }
+
+  - name: "legal"
+    label: "Légal"
+    folder: "content/legal"
+    create: true
+    slug: "{{slug}}"
+    fields:
+      - { label: "Titre", name: "title", widget: "string" }
+      - { label: "Texte", name: "body", widget: "markdown" }

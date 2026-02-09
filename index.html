@@ -1,0 +1,699 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"/>
+    <link rel="icon" type="image/png" href="assets/brand/mark.png"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Garden Events — Murs végétaux premium (naturel, stabilisé, extérieur) | Fabrication française</title>
+  <meta name="description" content="Garden Events conçoit, fabrique et installe des murs végétaux haut de gamme : intérieur/extérieur, stabilisé, mobilier vivant, toitures végétales. Entretien &amp; suivi. B2B."/>
+  <meta property="og:title" content="Garden Events — Murs végétaux premium (naturel, stabilisé, extérieur) | Fabrication française"/>
+  <meta property="og:description" content="Garden Events conçoit, fabrique et installe des murs végétaux haut de gamme : intérieur/extérieur, stabilisé, mobilier vivant, toitures végétales. Entretien &amp; suivi. B2B."/>
+  <meta property="og:type" content="website"/>
+<link rel="stylesheet" href="assets/style.css"/>
+<style>
+/* --- Added in V5A B2B v2 (KPIs + Clients strip) --- */
+.ge-section{padding:44px 0}
+.ge-container{max-width:1160px;margin:0 auto;padding:0 22px}
+.ge-section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:16px}
+.ge-section-head h2{margin:0;font-size:28px;letter-spacing:-.02em}
+.ge-section-head p{margin:0;color:rgba(11,20,17,.70);max-width:62ch;line-height:1.5}
+
+.ge-section--kpis{padding-top:10px;padding-bottom:10px}
+.ge-kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.ge-kpi{background:rgba(255,255,255,.86);border:1px solid rgba(12,22,18,.12);border-radius:18px;padding:16px;box-shadow:0 12px 40px rgba(0,0,0,.06)}
+.ge-kpi-num{font-weight:950;font-size:26px;letter-spacing:-.02em;color:#0b6b4a}
+.ge-kpi-label{margin-top:6px;color:rgba(11,20,17,.72);font-weight:750;line-height:1.35;font-size:13px}
+
+.ge-section--clients{padding-top:26px}
+.ge-client-strip{display:flex;gap:10px;flex-wrap:wrap}
+.ge-client-pill{padding:10px 12px;border-radius:999px;border:1px solid rgba(11,107,74,.18);background:rgba(11,107,74,.06);font-weight:850;color:rgba(11,20,17,.80);font-size:13px}
+.ge-note{margin-top:10px;color:rgba(11,20,17,.55);font-size:12px;line-height:1.45}
+
+@media (max-width:980px){
+  .ge-kpi-grid{grid-template-columns:1fr 1fr}
+  .ge-section-head{flex-direction:column;align-items:flex-start}
+}
+
+/* --- V3: Projects (logos + sectors) --- */
+.ge-section--projects{padding-top:26px}
+.ge-client-logos{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px 18px;
+  align-items:center;
+  padding:14px 0 4px;
+}
+.ge-client-logos img{
+  height:28px;
+  width:auto;
+  max-width:140px;
+  object-fit:contain;
+  filter:grayscale(1) contrast(1.05) opacity(.88);
+  transition:filter .2s ease, opacity .2s ease, transform .2s ease;
+}
+.ge-client-logos img:hover{
+  filter:grayscale(0) contrast(1.05) opacity(1);
+  transform:translateY(-1px);
+}
+.ge-sectors{margin-top:12px}
+.ge-sectors-title{
+  font-weight:950;
+  letter-spacing:-.01em;
+  margin:10px 0 10px;
+}
+.ge-sector-pills{display:flex;flex-wrap:wrap;gap:10px}
+.ge-sector-pill{
+  padding:10px 12px;border-radius:999px;
+  border:1px solid rgba(11,107,74,.18);
+  background:rgba(11,107,74,.06);
+  font-weight:850;color:rgba(11,20,17,.80);
+  font-size:13px;
+}
+
+/* --- UX updates (V5A v4): Hero carousel + sector buttons --- */
+.ge-hero-carousel{margin-top:14px}
+.ge-hero-slides{position:relative;min-height:150px}
+.ge-hero-slide{position:absolute;inset:0;opacity:0;transform:translateY(6px);transition:opacity .45s ease, transform .45s ease}
+.ge-hero-slide.is-active{opacity:1;transform:translateY(0)}
+.ge-hero-slide h1{margin:0 0 10px;font-size:56px;line-height:1.02;letter-spacing:-.02em}
+.ge-hero-sub{margin:0;color:rgba(11,20,17,.74);line-height:1.55;max-width:62ch;font-size:18px}
+.ge-hero-nav{display:flex;gap:8px;align-items:center;margin-top:14px}
+.ge-hero-dot{width:36px;height:10px;border-radius:999px;border:1px solid rgba(12,22,18,.14);background:rgba(11,107,74,.08);cursor:pointer;transition:all .2s ease}
+.ge-hero-dot.is-active{background:linear-gradient(135deg,#0b6b4a,#19a37a);border-color:rgba(11,107,74,.25)}
+.ge-hero-dot:hover{transform:translateY(-1px)}
+
+.ge-sector-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.ge-sector-btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:10px 12px;border-radius:999px;
+  border:1px solid rgba(11,107,74,.20);
+  background:rgba(11,107,74,.08);
+  font-weight:850;color:rgba(11,20,17,.85);
+  transition:transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.ge-sector-btn svg{width:18px;height:18px;fill:rgba(11,107,74,.95)}
+.ge-sector-btn:hover{transform:translateY(-1px);background:rgba(25,163,122,.12);border-color:rgba(25,163,122,.30)}
+.ge-sector-btn:nth-child(4n+2){background:rgba(0,160,122,.10)}
+.ge-sector-btn:nth-child(4n+3){background:rgba(226,194,0,.12);border-color:rgba(226,194,0,.28)}
+.ge-sector-btn:nth-child(4n+3) svg{fill:rgba(132,112,0,.95)}
+.ge-sector-btn:nth-child(4n+4){background:rgba(33,75,53,.08)}
+@media (max-width:980px){
+  .ge-hero-slide h1{font-size:44px}
+  .ge-hero-slides{min-height:190px}
+}
+
+/* --- Hero carousel (stable) --- */
+.geHeroCarousel{margin-top:0}
+.geHeroCarousel__viewport{min-height:132px}
+.geHeroCarousel__title{margin:0 0 10px}
+.geHeroCarousel__lead{margin:0;color:rgba(11,20,17,.78);line-height:1.55;max-width:70ch}
+.geHeroCarousel__nav{display:flex;gap:8px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.geHeroCarousel__dot{
+  width:34px;height:10px;border-radius:999px;
+  border:1px solid rgba(12,22,18,.14);
+  background:rgba(11,107,74,.08);
+  cursor:pointer;
+  transition:transform .15s ease, background .15s ease, border-color .15s ease;
+}
+.geHeroCarousel__dot.is-active{
+  background:linear-gradient(135deg,#0b6b4a,#19a37a);
+  border-color:rgba(11,107,74,.25);
+}
+.geHeroCarousel__dot:hover{transform:translateY(-1px)}
+.geHeroCarousel__noscript{margin-top:12px;color:rgba(11,20,17,.72)}
+@media (max-width:980px){
+  .geHeroCarousel__viewport{min-height:168px}
+}
+
+
+/* --- Solutions carousel --- */
+.geCarousel{position:relative;margin-top:18px}
+.geCarousel__viewport{overflow:hidden}
+.geCarousel__track{
+  display:flex;
+  gap:16px;
+  scroll-snap-type:x mandatory;
+  overflow-x:auto;
+  padding:6px 2px 10px;
+  scrollbar-width:none;
+}
+.geCarousel__track::-webkit-scrollbar{display:none}
+.geCarousel__card{
+  flex:0 0 clamp(280px, 32vw, 360px);
+  scroll-snap-align:start;
+  border-radius:18px;
+  border:1px solid rgba(12,22,18,.12);
+  background:#fff;
+  overflow:hidden;
+  text-decoration:none;
+  color:inherit;
+  box-shadow:0 18px 50px rgba(0,0,0,.08);
+}
+.geCarousel__img{height:180px;background-size:cover;background-position:center}
+.geCarousel__body{padding:14px 14px 16px}
+.geCarousel__body h3{margin:0 0 6px;font-size:16px;line-height:1.25}
+.geCarousel__body p{margin:0 0 10px;color:rgba(11,20,17,.72);font-weight:650;line-height:1.45;font-size:13px}
+.geCarousel__link{font-weight:900;color:rgba(11,107,74,.95)}
+.geCarousel__nav{
+  position:absolute;top:50%;
+  transform:translateY(-50%);
+  width:42px;height:42px;border-radius:999px;
+  border:1px solid rgba(12,22,18,.14);
+  background:rgba(255,255,255,.92);
+  box-shadow:0 18px 50px rgba(0,0,0,.10);
+  display:flex;align-items:center;justify-content:center;
+  cursor:pointer;
+}
+.geCarousel__nav--prev{left:-10px}
+.geCarousel__nav--next{right:-10px}
+.geCarousel__nav span{font-size:18px;font-weight:900}
+@media (max-width:980px){
+  .geCarousel__nav{display:none}
+  .geCarousel__card{flex-basis:78vw}
+}
+
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top__in">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/brand/logo-header.png" alt="Garden Events">
+      <div>
+        <div class="brand__name">Garden Events</div>
+        <div class="brand__tag">Accueil</div>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="solutions.html">Solutions</a>
+      <a href="realisations.html">Réalisations</a>
+      <a href="clients-secteurs.html">Clients & secteurs</a>
+      <a href="atelier.html">Atelier</a>
+            <a href="contact.html">Contact / Devis</a>
+    </nav>
+
+    <div class="actions">
+      <a class="btn btn--ghost" href="realisations.html">Voir les projets</a>
+      <a class="btn btn--primary" href="devis.html">Demander un devis</a>
+    </div>
+
+    <button class="burger" aria-label="Menu"><span></span><span></span></button>
+  </div>
+
+  <div class="mobile">
+    <a href="solutions.html">Solutions</a>
+    <a href="realisations.html">Réalisations</a>
+    <a href="clients-secteurs.html">Clients & secteurs</a>
+    <a href="atelier.html">Atelier</a>
+        <a href="contact.html">Contact</a>
+    <a class="btn btn--primary" href="devis.html">Demander un devis</a>
+  </div>
+</header>
+<main>
+  <section class="homeHero">
+    <div class="wrap homeHero__grid">
+      <div class="homeHero__copy">
+        <div class="eyebrow">Fabrication française • B2B • Île‑de‑France & Grand Ouest</div>
+        
+<div class="geHeroCarousel" data-ge-hero-carousel>
+  <div class="geHeroCarousel__viewport" aria-live="polite">
+    <h1 class="homeHero__title geHeroCarousel__title"></h1>
+    <p class="homeHero__lead geHeroCarousel__lead"></p>
+  </div>
+  <div class="geHeroCarousel__nav" aria-label="Choisir une activité">
+    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 1"></button>
+    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 2"></button>
+    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 3"></button>
+    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 4"></button>
+  </div>
+  <noscript>
+    <div class="geHeroCarousel__noscript">
+      <p><strong>Nos activités :</strong> murs végétaux, toiture végétale, paysagiste d’intérieur, mobilier vivant & végétalisation en pots.</p>
+    </div>
+  </noscript>
+</div>
+
+        <div class="homeHero__chips">
+          <span class="chip">Naturel intérieur</span>
+          <span class="chip">Naturel extérieur</span>
+          <span class="chip">Stabilisé</span>
+          <span class="chip">Location plantes & bacs</span>
+          <span class="chip">Entretien & supervision</span>
+        </div>
+
+        <div class="homeHero__cta">
+          <a class="btn btn--primary" href="devis.html">Recevoir une estimation</a>
+          <a class="btn btn--ghost" href="realisations.html">Voir les réalisations</a>
+        </div>
+
+        <div class="homeHero__proof">
+          <div class="proofCard">
+            <b>Atelier de fabrication</b>
+            <span>Assemblage, finitions & contrôle qualité en France.</span>
+          </div>
+          <div class="proofCard">
+            <b>Projets B2B</b>
+            <span>Sièges sociaux, hôtels, architectes, collectivités.</span>
+          </div>
+          <div class="proofCard">
+            <b>Maintenance</b>
+            <span>Contrats, interventions & suivi (selon solutions).</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="homeHero__media">
+        <div class="mediaFrame">
+          <img class="mediaFrame__img" src="images/ONEPOINT.jpg" alt="Mur végétal Garden Events — réalisation">
+          <div class="mediaFrame__badge">
+            <strong>Signature Garden Events</strong>
+            <span>Design + technique + maintenance : une approche premium, du premier plan au long terme.</span>
+          </div>
+        </div>
+
+        <img class="shape shape--a" src="assets/brand/Forme_4.1.png" alt="" aria-hidden="true">
+        <img class="shape shape--b" src="assets/brand/Forme_2.2.png" alt="" aria-hidden="true">
+      </div>
+    </div>
+  
+<section class="ge-section ge-section--kpis"><div class="ge-container"><div class="ge-section-head"><h2>Garden Events en chiffres !</h2><p>Quelques repères pour situer notre capacité de production et notre expérience terrain.</p></div>
+    <div class="ge-kpi-grid">
+      <div class="ge-kpi">
+        <div class="ge-kpi-num">35&nbsp;000+</div>
+        <div class="ge-kpi-label">plantes plantées en 2025</div>
+      </div>
+      <div class="ge-kpi">
+        <div class="ge-kpi-num">10+</div>
+        <div class="ge-kpi-label">ans d’expérience</div>
+      </div>
+      <div class="ge-kpi">
+        <div class="ge-kpi-num">2</div>
+        <div class="ge-kpi-label">agences (Île‑de‑France & Grand Ouest)</div>
+      </div>
+      <div class="ge-kpi">
+        <div class="ge-kpi-num">3</div>
+        <div class="ge-kpi-label">savoir‑faire : murs végétaux, toiture végétale, plantes d’intérieur</div>
+      </div>
+    </div>
+    </div></section>
+
+<section class="ge-section ge-section--projects">
+  <div class="ge-container">
+    <div class="ge-section-head">
+      <h2>Ils nous confient leurs projets</h2>
+      <p></p>
+    </div>
+
+    <div class="ge-client-logos" aria-label="Références clients">
+      <img src="assets/clients/bosch.png" alt="Bosch" loading="lazy" />
+      <img src="assets/clients/botify.png" alt="Botify" loading="lazy" />
+      <img src="assets/clients/bouygues-construction.png" alt="Bouygues Construction" loading="lazy" />
+      <img src="assets/clients/cbre.png" alt="CBRE" loading="lazy" />
+      <img src="assets/clients/dalkia.png" alt="Dalkia" loading="lazy" />
+      <img src="assets/clients/davines.png" alt="Davines" loading="lazy" />
+      <img src="assets/clients/districenter.png" alt="Districenter" loading="lazy" />
+      <img src="assets/clients/e-leclerc.png" alt="E Leclerc" loading="lazy" />
+      <img src="assets/clients/exki.png" alt="Exki" loading="lazy" />
+      <img src="assets/clients/hotel-de-pourtales.webp" alt="Hotel DE Pourtales" loading="lazy" />
+      <img src="assets/clients/hutchinson.png" alt="Hutchinson" loading="lazy" />
+      <img src="assets/clients/l-oreual.png" alt="L Oreual" loading="lazy" />
+      <img src="assets/clients/levallois-perret.png" alt="Levallois Perret" loading="lazy" />
+      <img src="assets/clients/maire-de-paris-5eme.jpg" alt="Maire DE Paris 5eme" loading="lazy" />
+      <img src="assets/clients/mairie-de-st-ouen-sur-seine.png" alt="Mairie DE ST Ouen SUR Seine" loading="lazy" />
+      <img src="assets/clients/mbpack.jpg" alt="Mbpack" loading="lazy" />
+      <img src="assets/clients/onepoint.png" alt="Onepoint" loading="lazy" />
+      <img src="assets/clients/ornikar.png" alt="Ornikar" loading="lazy" />
+      <img src="assets/clients/outscale.png" alt="Outscale" loading="lazy" />
+      <img src="assets/clients/pmu.png" alt="PMU" loading="lazy" />
+      <img src="assets/clients/saur.png" alt="Saur" loading="lazy" />
+      <img src="assets/clients/thales.png" alt="Thales" loading="lazy" />
+    </div>
+
+    <div class="ge-sectors">
+      <div class="ge-sectors-title">Secteurs d’activité</div>
+      <div class="ge-sector-pills">
+        <span class="ge-sector-pill">Entreprises générales du bâtiment</span>
+        <span class="ge-sector-pill">Architectes & AMO</span>
+        <span class="ge-sector-pill">Sièges sociaux & bureaux</span>
+        <span class="ge-sector-pill">Hôpitaux & santé</span>
+        <span class="ge-sector-pill">Hôtels & hospitality</span>
+        <span class="ge-sector-pill">Retail & centres commerciaux</span>
+        <span class="ge-sector-pill">Industrie & sites techniques</span>
+        <span class="ge-sector-pill">Collectivités & ERP</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+</section>
+
+  <section class="homeSection homeSection--tight">
+    <div class="wrap trustRow">
+      <div class="trustRow__left">
+        <div class="eyebrow">Ils nous confient leurs projets</div>
+        <h2>Des références B2B exigeantes</h2>
+        <p>
+          ETI, PME, grands groupes, hôtels, architectes et collectivités : nous intervenons là où la finition,
+          la fiabilité et la continuité esthétique comptent.
+        </p>
+      </div>
+      <div class="trustRow__right">
+        <div class="logoStrip" aria-label="Références clients">
+          <span class="logoPill">Outscale</span>
+          <span class="logoPill">Leclerc</span>
+          <span class="logoPill">Hutchinson</span>
+          <span class="logoPill">Salomon</span>
+          <span class="logoPill">Onepoint</span>
+          <span class="logoPill">Hôpitaux & ERP</span>
+        </div>
+        <div class="kpiRow">
+          <div class="kpi">
+            <b>2 agences</b>
+            <span>Paris (75008) • Atelier en Mayenne</span>
+          </div>
+          <div class="kpi">
+            <b>30+ réalisations</b>
+            <span>Un aperçu visible en ligne</span>
+          </div>
+          <div class="kpi">
+            <b>Projet → maintenance</b>
+            <span>Conception, pose, contrats & suivi</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <section class="homeSection homeSection--alt">
+    <div class="wrap">
+      <div class="sectionHead">
+        <h2>Pourquoi ça marche (et pourquoi ça dure)</h2>
+        <p>Le végétal est beau quand il est maîtrisé. Notre différence : la méthode + l’atelier + la maintenance.</p>
+      </div>
+
+      <div class="whyGrid">
+        <div class="whyCard">
+          <b>Conçu comme un lot technique</b>
+          <span>Lumière, accès, arrosage, sécurité, contraintes ERP : tout est cadré dès la conception.</span>
+        </div>
+        <div class="whyCard">
+          <b>Finition atelier & contrôle qualité</b>
+          <span>Assemblage, finitions, tests : un rendu premium reproductible, même en multi-sites.</span>
+        </div>
+        <div class="whyCard">
+          <b>Maintenance pensée dès le départ</b>
+          <span>Contrats, interventions et suivi : continuité esthétique et sérénité pour vos équipes.</span>
+        </div>
+        <div class="whyCard">
+          <b>Offres flexibles</b>
+          <span>Naturel, stabilisé, location, mobilier vivant : on adapte à vos contraintes et budgets.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="homeSection">
+    <div class="wrap">
+      <div class="sectionHead">
+        <h2>Solutions</h2>
+        <p>Une offre claire, des finitions haut de gamme, et une mise en œuvre maîtrisée — pour des espaces qui marquent.</p>
+      </div>
+
+
+      <div class="geCarousel" data-carousel="solutions">
+        <button class="geCarousel__nav geCarousel__nav--prev" type="button" aria-label="Précédent">
+          <span aria-hidden="true">←</span>
+        </button>
+
+        <div class="geCarousel__viewport">
+          <div class="geCarousel__track">
+            <a class="geCarousel__card" href="solutions-naturels-interieur.html">
+              <div class="geCarousel__img" style="background-image:url('images/ESCP.jpg')"></div>
+              <div class="geCarousel__body">
+                <h3>Murs végétaux naturels — intérieur</h3>
+                <p>Avec ou sans fixation. Pilotage, irrigation et éclairage horticole selon le projet.</p>
+                <span class="geCarousel__link">Découvrir →</span>
+              </div>
+            </a>
+
+            <a class="geCarousel__card" href="solutions-naturels-exterieur.html">
+              <div class="geCarousel__img" style="background-image:url('images/Outscale%2092.jpg')"></div>
+              <div class="geCarousel__body">
+                <h3>Murs végétaux naturels — extérieur</h3>
+                <p>Gestion intelligente de l’eau (capteur météo) et supervision pour prévenir pannes et surconsommations.</p>
+                <span class="geCarousel__link">Découvrir →</span>
+              </div>
+            </a>
+
+            <a class="geCarousel__card" href="solutions-stabilises.html">
+              <div class="geCarousel__img" style="background-image:url('images/mur-vegetal-stabilise-feuillages.jpg')"></div>
+              <div class="geCarousel__body">
+                <h3>Murs végétaux stabilisés</h3>
+                <p>Végétal naturel stabilisé : zéro arrosage, zéro taille. Idéal en intérieur, rendu dense et premium.</p>
+                <span class="geCarousel__link">Découvrir →</span>
+              </div>
+            </a>
+
+            <a class="geCarousel__card" href="solutions-location.html">
+              <div class="geCarousel__img" style="background-image:url('images/Paris%2015eme.jpg')"></div>
+              <div class="geCarousel__body">
+                <h3>Location végétale</h3>
+                <p>Plantes & bacs, formules B2B et remplacement garanti pour une présence végétale sans friction.</p>
+                <span class="geCarousel__link">Découvrir →</span>
+              </div>
+            </a>
+
+            <a class="geCarousel__card" href="solutions-entretien.html">
+              <div class="geCarousel__img" style="background-image:url('images/HOPITAL%20CITE%20DES%20FLEURS.JPG')"></div>
+              <div class="geCarousel__body">
+                <h3>Entretien & suivi</h3>
+                <p>Contrats, visites planifiées, suivi des consommations et continuité esthétique de vos installations.</p>
+                <span class="geCarousel__link">Découvrir →</span>
+              </div>
+            </a>
+
+            <a class="geCarousel__card" href="solutions-toiture.html">
+              <div class="geCarousel__img" style="background-image:url('images/Village%20Olympiaque%2093.jpg')"></div>
+              <div class="geCarousel__body">
+                <h3>Toiture végétale</h3>
+                <p>Solutions techniques, choix de substrats et maintenance adaptée pour des toitures durables.</p>
+                <span class="geCarousel__link">Découvrir →</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <button class="geCarousel__nav geCarousel__nav--next" type="button" aria-label="Suivant">
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="homeSection homeSection--alt">
+    <div class="wrap split">
+      <div class="split__media">
+        <img class="split__img" src="images/HOPITAL%20CITE%20DES%20FLEURS.JPG" alt="Projet Garden Events — végétalisation">
+        <img class="shape shape--c" src="assets/brand/Forme_3.1.png" alt="" aria-hidden="true">
+      </div>
+      <div class="split__copy">
+        <div class="eyebrow">Parcours simple • Preuves rapides • Conversion</div>
+        <h2>Une méthode de projet qui rassure</h2>
+        <p>
+          On traite le végétal comme un lot technique et esthétique : contraintes de lumière, arrosage, accès, sécurité.
+          Résultat : une intégration propre, durable, et facile à maintenir.
+        </p>
+        <ul class="bullets">
+          <li><span class="dot"></span><span><b>Conception</b> : plans, contraintes, choix végétaux.</span></li>
+          <li><span class="dot"></span><span><b>Fabrication</b> : atelier, finitions, contrôle qualité.</span></li>
+          <li><span class="dot"></span><span><b>Pose</b> : installation et mise en service.</span></li>
+          <li><span class="dot"></span><span><b>Entretien</b> : suivi, interventions, reporting (selon contrat).</span></li>
+        </ul>
+        <div class="homeHero__cta" style="margin-top:16px">
+          <a class="btn btn--primary" href="devis.html">Parler de votre projet</a>
+          <a class="btn btn--ghost" href="atelier.html">Découvrir l’atelier</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="homeSection">
+    <div class="wrap">
+      <div class="sectionHead">
+        <h2>Réalisations</h2>
+        <p>Une sélection de projets pour apprécier le niveau de finition et l’intégration à l’architecture.</p>
+      </div>
+
+      <div class="mosaic">
+        <a class="mosaic__big" href="realisations.html" style="background-image:url('images/LECLERC%20DE%20YVETOT.jpg')">
+          <span class="mosaic__tag">Naturel</span>
+          <span class="mosaic__title">Voir toutes les réalisations</span>
+        </a>
+        <a class="mosaic__small" href="realisations.html" style="background-image:url('images/MB%20PACK%20(53).jpg')">
+          <span class="mosaic__tag">Pots</span>
+        </a>
+        <a class="mosaic__small" href="realisations.html" style="background-image:url('images/Citi.jpg')">
+          <span class="mosaic__tag">Intérieur</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="homeSection homeSection--newsletter">
+    <div class="wrap newsletterBox">
+      <div>
+        <h2>La newsletter Garden Events</h2>
+        <p>Chaque mois : inspirations, retours d’expérience, coulisses atelier et tendances de végétalisation haut de gamme.</p>
+      </div>
+      <form class="newsletterForm" name="newsletter" method="post" data-netlify="true">
+        <input type="hidden" name="form-name" value="newsletter" />
+        <input type="email" name="email" placeholder="Votre email professionnel" required>
+        <button class="btn btn--primary" type="submit">Je m’inscris</button>
+        <small>Pas de spam. Désinscription en 1 clic.</small>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footerGrid">
+      <div class="footerCol">
+        <img class="footer__logo" src="assets/brand/logo-footer.png" alt="Garden Events"/>
+        <h4>Garden Events</h4>
+        <span>Fabrication & pose — France</span>
+        <span>IDF • Grand Ouest</span>
+        <span>Tél. <a href="tel:+33980658324">09 80 65 83 24</a></span>
+        <span>Email <a href="mailto:atelier@gardenevents.fr">atelier@gardenevents.fr</a></span>
+      </div>
+
+      <div class="footerCol">
+        <h4>Solutions</h4>
+        <a href="solutions-naturels-interieur.html">Naturel • Intérieur</a>
+        <a href="solutions-naturels-interieur-sans-fixation.html">— Sans fixation</a>
+        <a href="solutions-naturels-interieur-avec-fixation.html">— Avec fixation</a>
+        <a href="solutions-naturels-exterieur.html">Naturel • Extérieur</a>
+        <a href="solutions-stabilises.html">Stabilisés</a>
+        <a href="solutions-toiture.html">Toiture végétale</a>
+        <a href="solutions-mobilier.html">Mobilier vivant</a>
+        <a href="solutions-paysagiste-interieur.html">Paysagiste d’intérieur</a>
+        <a href="solutions-amenagement.html">Aménagement paysager</a>
+        <a href="solutions-entretien.html">Entretien & suivi</a>
+        <a href="solutions-location.html">Location végétale</a>
+      </div>
+
+      <div class="footerCol">
+        <h4>Clients & secteurs</h4>
+        <a href="secteur-bureaux.html">Bureaux & sièges sociaux</a>
+        <a href="secteur-hotels.html">Hôtels & hospitality</a>
+        <a href="secteur-retail.html">Retail & centres commerciaux</a>
+        <a href="secteur-industrie.html">Industrie & sites techniques</a>
+        <a href="secteur-collectivites.html">Collectivités & ERP</a>
+        <a href="secteur-architectes-eg.html">Architectes & entreprises générales</a>
+      </div>
+
+      <div class="footerCol">
+        <h4>Atelier</h4>
+        <a href="atelier.html">Fabrication française</a>
+        <a href="atelier.html#be">Bureau d’études</a>
+        <a href="atelier.html#pose">Installation</a>
+        <a href="solutions-entretien.html">Maintenance</a>
+        <a href="realisations.html">Réalisations</a>
+      </div>
+
+      <div class="footerCol">
+        <h4>Légal</h4>
+        <a href="mentions-legales.html">Mentions légales</a> • <a href="faq.html">FAQ</a>
+        <a href="cgv.html">CGV (B2B)</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="politique-cookies.html">Cookies</a>
+        <a href="plan-du-site.html">Plan du site</a>
+      </div>
+    </div>
+
+    <div class="footerBottom">
+      <div>© <span data-year></span> Garden Events</div>
+      <div><a href="admin/">Admin</a></div>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+
+<script>
+(function(){
+  const root = document.querySelector('[data-ge-hero-carousel]');
+  if(!root) return;
+
+  const slides = [{'title': 'Murs végétaux premium, pensés pour durer.', 'lead': 'Naturel intérieur & extérieur • Fabrication française • Entretien & suivi'}, {'title': 'Toitures végétales & terrasses vivantes.', 'lead': 'Études, mise en œuvre, sécurité & pérennité des systèmes'}, {'title': 'Paysagiste d’intérieur pour espaces d’exception.', 'lead': 'Scénographies végétales, plantes en hydroculture • Location possible'}, {'title': 'Mobilier vivant & végétalisation en pots.', 'lead': 'Une densité végétale élégante, flexible et budgétairement optimisée'}];
+  const titleEl = root.querySelector('.geHeroCarousel__title');
+  const leadEl = root.querySelector('.geHeroCarousel__lead');
+  const dots = Array.from(root.querySelectorAll('.geHeroCarousel__dot'));
+  let idx = 0;
+  let timer = null;
+
+  function render(i){
+    idx = (i + slides.length) % slides.length;
+    const s = slides[idx];
+    titleEl.textContent = s.title;
+    leadEl.textContent = s.lead;
+    dots.forEach((d,k)=>d.classList.toggle('is-active', k===idx));
+  }
+
+  function start(){
+    stop();
+    timer = setInterval(()=>render(idx+1), 4200);
+  }
+  function stop(){ if(timer) clearInterval(timer); timer=null; }
+
+  dots.forEach((d,k)=>d.addEventListener('click', ()=>{ render(k); start(); }));
+  root.addEventListener('mouseenter', stop);
+  root.addEventListener('mouseleave', start);
+
+  // Ensure first render after DOM is ready
+  render(0);
+  start();
+})();
+</script>
+
+
+<script>
+(function(){
+  const root = document.querySelector('[data-carousel="solutions"]');
+  if(!root) return;
+  const track = root.querySelector('.geCarousel__track');
+  const prev = root.querySelector('.geCarousel__nav--prev');
+  const next = root.querySelector('.geCarousel__nav--next');
+
+  function cardStep(){
+    const card = track.querySelector('.geCarousel__card');
+    if(!card) return 320;
+    const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap || 16) || 16;
+    return card.getBoundingClientRect().width + gap;
+  }
+
+  function scrollByDir(dir){
+    track.scrollBy({ left: dir * cardStep(), behavior: 'smooth' });
+  }
+
+  prev && prev.addEventListener('click', () => scrollByDir(-1));
+  next && next.addEventListener('click', () => scrollByDir(1));
+
+  // Enable/disable arrows based on scroll position
+  function update(){
+    const max = track.scrollWidth - track.clientWidth - 2;
+    const x = track.scrollLeft;
+    if(prev) prev.disabled = x <= 2;
+    if(next) next.disabled = x >= max;
+    if(prev) prev.style.opacity = prev.disabled ? '0.4' : '1';
+    if(next) next.style.opacity = next.disabled ? '0.4' : '1';
+  }
+  track.addEventListener('scroll', update, { passive:true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+
+</body>
+</html>
