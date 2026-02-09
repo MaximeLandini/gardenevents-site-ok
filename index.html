@@ -4,7 +4,8 @@
   <meta charset="utf-8"/>
     <link rel="icon" type="image/png" href="assets/brand/mark.png"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Garden Events — Murs végétaux premium (naturel, stabilisé, extérieur) | Fabrication française</title>
+  <title>Garden Events — Site en maintenance</title>
+  <meta name="robots" content="noindex,nofollow" />
   <meta name="description" content="Garden Events conçoit, fabrique et installe des murs végétaux haut de gamme : intérieur/extérieur, stabilisé, mobilier vivant, toitures végétales. Entretien &amp; suivi. B2B."/>
   <meta property="og:title" content="Garden Events — Murs végétaux premium (naturel, stabilisé, extérieur) | Fabrication française"/>
   <meta property="og:description" content="Garden Events conçoit, fabrique et installe des murs végétaux haut de gamme : intérieur/extérieur, stabilisé, mobilier vivant, toitures végétales. Entretien &amp; suivi. B2B."/>
@@ -173,525 +174,319 @@
 }
 
 </style>
+
+  <style>
+    /* Maintenance — reprend la DA Garden Events (charte + composants existants) */
+    .geMaint{padding: 26px 0 8px;}
+    .geMaint__grid{display:grid;grid-template-columns: 1.05fr .95fr;gap:18px;align-items:stretch;}
+    @media (max-width: 980px){.geMaint__grid{grid-template-columns:1fr}}
+    .geMaint__card{border:1px solid var(--line);border-radius:var(--r2);background:var(--card);box-shadow:var(--shadow);overflow:hidden;}
+    .geMaint__copy{padding:24px;}
+    .geMaint__kicker{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:12px;}
+    .gePill{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.72);font-size:12px;color:var(--muted);}
+    .gePill b{color:var(--ink)}
+    .geMaint h1{margin:0 0 10px;font-size:44px;line-height:1.05;letter-spacing:-.02em;}
+    @media (max-width: 520px){.geMaint h1{font-size:34px}}
+    .geMaint .lead{margin:0 0 18px;color:var(--muted);line-height:1.65;font-size:15.5px;max-width:64ch;}
+    .geMaint__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;}
+    .geMaint__media{position:relative;min-height:420px;}
+    .geMaint__media img{width:100%;height:100%;object-fit:cover;display:block;}
+    .geMaint__badge{position:absolute;left:14px;top:14px;right:14px;border-radius:18px;padding:12px 12px;background:rgba(255,255,255,.86);border:1px solid var(--line);backdrop-filter: blur(8px);}
+    .geMaint__badge b{display:block}
+    .geMaint__badge span{display:block;color:var(--muted);font-size:12px;margin-top:2px;}
+    .geInsta{margin-top:18px;}
+    .geInsta__head{display:flex;justify-content:space-between;gap:12px;align-items:flex-end;margin-bottom:10px;}
+    .geInsta__head h2{margin:0;font-size:14px;letter-spacing:.12em;text-transform:uppercase;}
+    .geInsta__head p{margin:0;color:var(--muted);font-size:12px;}
+    .geInsta__wrap{position:relative;}
+    .geInsta__track{display:flex;gap:12px;overflow:auto;scroll-snap-type:x mandatory;padding:2px 2px 10px;scrollbar-width:none;}
+    .geInsta__track::-webkit-scrollbar{display:none;}
+    .geInsta__card{flex:0 0 clamp(240px, 30vw, 330px);scroll-snap-align:start;border-radius:18px;border:1px solid var(--line);overflow:hidden;background:#fff;box-shadow:var(--shadow2);}
+    .geInsta__img{height:220px;background-size:cover;background-position:center;}
+    .geInsta__nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.85);display:grid;place-items:center;cursor:pointer;box-shadow:var(--shadow2);}
+    .geInsta__nav:hover{background:#fff}
+    .geInsta__nav.left{left:-10px}
+    .geInsta__nav.right{right:-10px}
+    @media (max-width: 980px){.geInsta__nav{display:none}}
+    .geForm{display:grid;gap:10px;margin-top:14px;}
+    .geForm__row{display:grid;grid-template-columns: 1fr 1fr;gap:10px;}
+    @media (max-width: 520px){.geForm__row{grid-template-columns:1fr}}
+    .geInput,.geTextarea{width:100%;padding:12px 12px;border-radius:14px;border:1px solid var(--line);background:#fff;font:inherit;}
+    .geTextarea{min-height:110px;resize:vertical;}
+    .geFine{margin:8px 0 0;color:var(--muted);font-size:12px;line-height:1.5;}
+    .geContact{margin-top:18px;}
+  
+
+    /* Maintenance: hide site navigation/menu */
+    header nav, header .nav, header .menu, header .headerNav, header [data-nav], header [data-menu]{
+      display:none !important;
+    }
+    header a[href^="/"], header a[href^="./"], header a[href^="../"]{
+      pointer-events:none;
+      cursor:default;
+    }
+
+
+    /* Maintenance: disable access to the rest of the site (links) */
+    footer nav, footer .nav, footer .menu, footer .footerNav, footer [data-nav], footer [data-menu]{
+      display:none !important;
+    }
+    /* Disable all internal links; keep mailto/tel and external links (http) */
+    a[href^="/"], a[href^="./"], a[href^="../"], a[href^="#"]{
+      pointer-events:none !important;
+      cursor:default !important;
+      opacity:.85;
+      text-decoration:none !important;
+    }
+    a[href^="mailto:"], a[href^="tel:"], a[href^="http"], a[href^="https"]{
+      pointer-events:auto !important;
+      cursor:pointer !important;
+    }
+
+
+.ge-maint-brand{max-width:1180px;margin:24px auto 0;padding:0 22px;display:flex;gap:14px;align-items:center}
+.ge-maint-brand__mark{width:44px;height:44px;border-radius:14px;background:rgba(16,112,73,.08);display:grid;place-items:center;flex:0 0 auto}
+.ge-maint-brand__mark img{width:26px;height:26px;display:block}
+.ge-maint-brand__name{font-weight:700;letter-spacing:-.02em}
+.ge-maint-brand__tag{opacity:.72;font-size:13px;margin-top:2px}
+@media (max-width:720px){.ge-maint-brand{margin-top:16px}.ge-maint-brand__tag{display:none}}
+</style>
+
 </head>
 <body>
-<header class="top">
-  <div class="wrap top__in">
-    <a class="brand" href="index.html">
-      <img class="brand__logo" src="assets/brand/logo-header.png" alt="Garden Events">
-      <div>
-        <div class="brand__name">Garden Events</div>
-        <div class="brand__tag">Accueil</div>
-      </div>
-    </a>
 
-    <nav class="nav">
-      <a href="solutions.html">Solutions</a>
-      <a href="realisations.html">Réalisations</a>
-      <a href="clients-secteurs.html">Clients & secteurs</a>
-      <a href="atelier.html">Atelier</a>
-            <a href="contact.html">Contact / Devis</a>
-    </nav>
-
-    <div class="actions">
-      <a class="btn btn--ghost" href="realisations.html">Voir les projets</a>
-      <a class="btn btn--primary" href="devis.html">Demander un devis</a>
-    </div>
-
-    <button class="burger" aria-label="Menu"><span></span><span></span></button>
+<div class="ge-maint-brand" aria-label="Garden Events">
+  <div class="ge-maint-brand__mark">
+    <img src="assets/brand/mark.png" alt="Garden Events" />
   </div>
-
-  <div class="mobile">
-    <a href="solutions.html">Solutions</a>
-    <a href="realisations.html">Réalisations</a>
-    <a href="clients-secteurs.html">Clients & secteurs</a>
-    <a href="atelier.html">Atelier</a>
-        <a href="contact.html">Contact</a>
-    <a class="btn btn--primary" href="devis.html">Demander un devis</a>
+  <div class="ge-maint-brand__text">
+    <div class="ge-maint-brand__name">Garden Events</div>
+    <div class="ge-maint-brand__tag">Fabricant · Installateur · Entretien — Île-de-France & Grand Ouest</div>
   </div>
-</header>
-<main>
-  <section class="homeHero">
-    <div class="wrap homeHero__grid">
-      <div class="homeHero__copy">
-        <div class="eyebrow">Fabrication française • B2B • Île‑de‑France & Grand Ouest</div>
-        
-<div class="geHeroCarousel" data-ge-hero-carousel>
-  <div class="geHeroCarousel__viewport" aria-live="polite">
-    <h1 class="homeHero__title geHeroCarousel__title"></h1>
-    <p class="homeHero__lead geHeroCarousel__lead"></p>
-  </div>
-  <div class="geHeroCarousel__nav" aria-label="Choisir une activité">
-    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 1"></button>
-    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 2"></button>
-    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 3"></button>
-    <button class="geHeroCarousel__dot" type="button" aria-label="Activité 4"></button>
-  </div>
-  <noscript>
-    <div class="geHeroCarousel__noscript">
-      <p><strong>Nos activités :</strong> murs végétaux, toiture végétale, paysagiste d’intérieur, mobilier vivant & végétalisation en pots.</p>
-    </div>
-  </noscript>
 </div>
 
-        <div class="homeHero__chips">
-          <span class="chip">Naturel intérieur</span>
-          <span class="chip">Naturel extérieur</span>
-          <span class="chip">Stabilisé</span>
-          <span class="chip">Location plantes & bacs</span>
-          <span class="chip">Entretien & supervision</span>
-        </div>
-
-        <div class="homeHero__cta">
-          <a class="btn btn--primary" href="devis.html">Recevoir une estimation</a>
-          <a class="btn btn--ghost" href="realisations.html">Voir les réalisations</a>
-        </div>
-
-        <div class="homeHero__proof">
-          <div class="proofCard">
-            <b>Atelier de fabrication</b>
-            <span>Assemblage, finitions & contrôle qualité en France.</span>
-          </div>
-          <div class="proofCard">
-            <b>Projets B2B</b>
-            <span>Sièges sociaux, hôtels, architectes, collectivités.</span>
-          </div>
-          <div class="proofCard">
-            <b>Maintenance</b>
-            <span>Contrats, interventions & suivi (selon solutions).</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="homeHero__media">
-        <div class="mediaFrame">
-          <img class="mediaFrame__img" src="images/ONEPOINT.jpg" alt="Mur végétal Garden Events — réalisation">
-          <div class="mediaFrame__badge">
-            <strong>Signature Garden Events</strong>
-            <span>Design + technique + maintenance : une approche premium, du premier plan au long terme.</span>
-          </div>
-        </div>
-
-        <img class="shape shape--a" src="assets/brand/Forme_4.1.png" alt="" aria-hidden="true">
-        <img class="shape shape--b" src="assets/brand/Forme_2.2.png" alt="" aria-hidden="true">
-      </div>
-    </div>
-  
-<section class="ge-section ge-section--kpis"><div class="ge-container"><div class="ge-section-head"><h2>Garden Events en chiffres !</h2><p>Quelques repères pour situer notre capacité de production et notre expérience terrain.</p></div>
-    <div class="ge-kpi-grid">
-      <div class="ge-kpi">
-        <div class="ge-kpi-num">35&nbsp;000+</div>
-        <div class="ge-kpi-label">plantes plantées en 2025</div>
-      </div>
-      <div class="ge-kpi">
-        <div class="ge-kpi-num">10+</div>
-        <div class="ge-kpi-label">ans d’expérience</div>
-      </div>
-      <div class="ge-kpi">
-        <div class="ge-kpi-num">2</div>
-        <div class="ge-kpi-label">agences (Île‑de‑France & Grand Ouest)</div>
-      </div>
-      <div class="ge-kpi">
-        <div class="ge-kpi-num">3</div>
-        <div class="ge-kpi-label">savoir‑faire : murs végétaux, toiture végétale, plantes d’intérieur</div>
-      </div>
-    </div>
-    </div></section>
-
-<section class="ge-section ge-section--projects">
-  <div class="ge-container">
-    <div class="ge-section-head">
-      <h2>Ils nous confient leurs projets</h2>
-      <p></p>
-    </div>
-
-    <div class="ge-client-logos" aria-label="Références clients">
-      <img src="assets/clients/bosch.png" alt="Bosch" loading="lazy" />
-      <img src="assets/clients/botify.png" alt="Botify" loading="lazy" />
-      <img src="assets/clients/bouygues-construction.png" alt="Bouygues Construction" loading="lazy" />
-      <img src="assets/clients/cbre.png" alt="CBRE" loading="lazy" />
-      <img src="assets/clients/dalkia.png" alt="Dalkia" loading="lazy" />
-      <img src="assets/clients/davines.png" alt="Davines" loading="lazy" />
-      <img src="assets/clients/districenter.png" alt="Districenter" loading="lazy" />
-      <img src="assets/clients/e-leclerc.png" alt="E Leclerc" loading="lazy" />
-      <img src="assets/clients/exki.png" alt="Exki" loading="lazy" />
-      <img src="assets/clients/hotel-de-pourtales.webp" alt="Hotel DE Pourtales" loading="lazy" />
-      <img src="assets/clients/hutchinson.png" alt="Hutchinson" loading="lazy" />
-      <img src="assets/clients/l-oreual.png" alt="L Oreual" loading="lazy" />
-      <img src="assets/clients/levallois-perret.png" alt="Levallois Perret" loading="lazy" />
-      <img src="assets/clients/maire-de-paris-5eme.jpg" alt="Maire DE Paris 5eme" loading="lazy" />
-      <img src="assets/clients/mairie-de-st-ouen-sur-seine.png" alt="Mairie DE ST Ouen SUR Seine" loading="lazy" />
-      <img src="assets/clients/mbpack.jpg" alt="Mbpack" loading="lazy" />
-      <img src="assets/clients/onepoint.png" alt="Onepoint" loading="lazy" />
-      <img src="assets/clients/ornikar.png" alt="Ornikar" loading="lazy" />
-      <img src="assets/clients/outscale.png" alt="Outscale" loading="lazy" />
-      <img src="assets/clients/pmu.png" alt="PMU" loading="lazy" />
-      <img src="assets/clients/saur.png" alt="Saur" loading="lazy" />
-      <img src="assets/clients/thales.png" alt="Thales" loading="lazy" />
-    </div>
-
-    <div class="ge-sectors">
-      <div class="ge-sectors-title">Secteurs d’activité</div>
-      <div class="ge-sector-pills">
-        <span class="ge-sector-pill">Entreprises générales du bâtiment</span>
-        <span class="ge-sector-pill">Architectes & AMO</span>
-        <span class="ge-sector-pill">Sièges sociaux & bureaux</span>
-        <span class="ge-sector-pill">Hôpitaux & santé</span>
-        <span class="ge-sector-pill">Hôtels & hospitality</span>
-        <span class="ge-sector-pill">Retail & centres commerciaux</span>
-        <span class="ge-sector-pill">Industrie & sites techniques</span>
-        <span class="ge-sector-pill">Collectivités & ERP</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-</section>
-
-  <section class="homeSection homeSection--tight">
-    <div class="wrap trustRow">
-      <div class="trustRow__left">
-        <div class="eyebrow">Ils nous confient leurs projets</div>
-        <h2>Des références B2B exigeantes</h2>
-        <p>
-          ETI, PME, grands groupes, hôtels, architectes et collectivités : nous intervenons là où la finition,
-          la fiabilité et la continuité esthétique comptent.
-        </p>
-      </div>
-      <div class="trustRow__right">
-        <div class="logoStrip" aria-label="Références clients">
-          <span class="logoPill">Outscale</span>
-          <span class="logoPill">Leclerc</span>
-          <span class="logoPill">Hutchinson</span>
-          <span class="logoPill">Salomon</span>
-          <span class="logoPill">Onepoint</span>
-          <span class="logoPill">Hôpitaux & ERP</span>
-        </div>
-        <div class="kpiRow">
-          <div class="kpi">
-            <b>2 agences</b>
-            <span>Paris (75008) • Atelier en Mayenne</span>
-          </div>
-          <div class="kpi">
-            <b>30+ réalisations</b>
-            <span>Un aperçu visible en ligne</span>
-          </div>
-          <div class="kpi">
-            <b>Projet → maintenance</b>
-            <span>Conception, pose, contrats & suivi</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
   
 
-  <section class="homeSection homeSection--alt">
+  <main class="geMaint">
     <div class="wrap">
-      <div class="sectionHead">
-        <h2>Pourquoi ça marche (et pourquoi ça dure)</h2>
-        <p>Le végétal est beau quand il est maîtrisé. Notre différence : la méthode + l’atelier + la maintenance.</p>
-      </div>
+      <section class="geMaint__grid">
+        <div class="geMaint__card geMaint__copy">
+          <div class="geMaint__kicker">
+            <span class="gePill"><b>Site en maintenance</b> • Garden Events revient très vite</span>
+            <span class="gePill">Murs végétaux • Toitures végétales • Végétalisation d’intérieur</span>
+          </div>
 
-      <div class="whyGrid">
-        <div class="whyCard">
-          <b>Conçu comme un lot technique</b>
-          <span>Lumière, accès, arrosage, sécurité, contraintes ERP : tout est cadré dès la conception.</span>
+          <h1>Site web en maintenance.<br/>Garden Events revient très vite.</h1>
+          <p class="lead">
+            Pour toute demande (devis, étude, entretien), laissez-nous un message :
+            nous vous répondons rapidement.
+          </p>
+
+          <div class="geMaint__cta">
+            <a class="btn btn--primary" href="#contact">Faire une demande</a>
+            <a class="btn btn--ghost" href="mailto:contact@gardenevents.fr">contact@gardenevents.fr</a>
+          </div>
+
+          <p class="geFine">🔒 L’accès aux autres pages est temporairement bloqué pendant la maintenance.</p>
         </div>
-        <div class="whyCard">
-          <b>Finition atelier & contrôle qualité</b>
-          <span>Assemblage, finitions, tests : un rendu premium reproductible, même en multi-sites.</span>
-        </div>
-        <div class="whyCard">
-          <b>Maintenance pensée dès le départ</b>
-          <span>Contrats, interventions et suivi : continuité esthétique et sérénité pour vos équipes.</span>
-        </div>
-        <div class="whyCard">
-          <b>Offres flexibles</b>
-          <span>Naturel, stabilisé, location, mobilier vivant : on adapte à vos contraintes et budgets.</span>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section class="homeSection">
-    <div class="wrap">
-      <div class="sectionHead">
-        <h2>Solutions</h2>
-        <p>Une offre claire, des finitions haut de gamme, et une mise en œuvre maîtrisée — pour des espaces qui marquent.</p>
-      </div>
-
-
-      <div class="geCarousel" data-carousel="solutions">
-        <button class="geCarousel__nav geCarousel__nav--prev" type="button" aria-label="Précédent">
-          <span aria-hidden="true">←</span>
-        </button>
-
-        <div class="geCarousel__viewport">
-          <div class="geCarousel__track">
-            <a class="geCarousel__card" href="solutions-naturels-interieur.html">
-              <div class="geCarousel__img" style="background-image:url('images/ESCP.jpg')"></div>
-              <div class="geCarousel__body">
-                <h3>Murs végétaux naturels — intérieur</h3>
-                <p>Avec ou sans fixation. Pilotage, irrigation et éclairage horticole selon le projet.</p>
-                <span class="geCarousel__link">Découvrir →</span>
-              </div>
-            </a>
-
-            <a class="geCarousel__card" href="solutions-naturels-exterieur.html">
-              <div class="geCarousel__img" style="background-image:url('images/Outscale%2092.jpg')"></div>
-              <div class="geCarousel__body">
-                <h3>Murs végétaux naturels — extérieur</h3>
-                <p>Gestion intelligente de l’eau (capteur météo) et supervision pour prévenir pannes et surconsommations.</p>
-                <span class="geCarousel__link">Découvrir →</span>
-              </div>
-            </a>
-
-            <a class="geCarousel__card" href="solutions-stabilises.html">
-              <div class="geCarousel__img" style="background-image:url('images/mur-vegetal-stabilise-feuillages.jpg')"></div>
-              <div class="geCarousel__body">
-                <h3>Murs végétaux stabilisés</h3>
-                <p>Végétal naturel stabilisé : zéro arrosage, zéro taille. Idéal en intérieur, rendu dense et premium.</p>
-                <span class="geCarousel__link">Découvrir →</span>
-              </div>
-            </a>
-
-            <a class="geCarousel__card" href="solutions-location.html">
-              <div class="geCarousel__img" style="background-image:url('images/Paris%2015eme.jpg')"></div>
-              <div class="geCarousel__body">
-                <h3>Location végétale</h3>
-                <p>Plantes & bacs, formules B2B et remplacement garanti pour une présence végétale sans friction.</p>
-                <span class="geCarousel__link">Découvrir →</span>
-              </div>
-            </a>
-
-            <a class="geCarousel__card" href="solutions-entretien.html">
-              <div class="geCarousel__img" style="background-image:url('images/HOPITAL%20CITE%20DES%20FLEURS.JPG')"></div>
-              <div class="geCarousel__body">
-                <h3>Entretien & suivi</h3>
-                <p>Contrats, visites planifiées, suivi des consommations et continuité esthétique de vos installations.</p>
-                <span class="geCarousel__link">Découvrir →</span>
-              </div>
-            </a>
-
-            <a class="geCarousel__card" href="solutions-toiture.html">
-              <div class="geCarousel__img" style="background-image:url('images/Village%20Olympiaque%2093.jpg')"></div>
-              <div class="geCarousel__body">
-                <h3>Toiture végétale</h3>
-                <p>Solutions techniques, choix de substrats et maintenance adaptée pour des toitures durables.</p>
-                <span class="geCarousel__link">Découvrir →</span>
-              </div>
-            </a>
+        <div class="geMaint__card geMaint__media">
+          <img src="images/ONEPOINT.jpg" alt="Mur végétal premium Garden Events" loading="eager" />
+          <div class="geMaint__badge">
+            <b>Fabricant-installateur</b>
+            <span>Atelier mayennais • pose & entretien en interne • B2B</span>
           </div>
         </div>
+      </section>
 
-        <button class="geCarousel__nav geCarousel__nav--next" type="button" aria-label="Suivant">
-          <span aria-hidden="true">→</span>
-        </button>
-      </div>
-    </div>
-  </section>
-
-  <section class="homeSection homeSection--alt">
-    <div class="wrap split">
-      <div class="split__media">
-        <img class="split__img" src="images/HOPITAL%20CITE%20DES%20FLEURS.JPG" alt="Projet Garden Events — végétalisation">
-        <img class="shape shape--c" src="assets/brand/Forme_3.1.png" alt="" aria-hidden="true">
-      </div>
-      <div class="split__copy">
-        <div class="eyebrow">Parcours simple • Preuves rapides • Conversion</div>
-        <h2>Une méthode de projet qui rassure</h2>
-        <p>
-          On traite le végétal comme un lot technique et esthétique : contraintes de lumière, arrosage, accès, sécurité.
-          Résultat : une intégration propre, durable, et facile à maintenir.
-        </p>
-        <ul class="bullets">
-          <li><span class="dot"></span><span><b>Conception</b> : plans, contraintes, choix végétaux.</span></li>
-          <li><span class="dot"></span><span><b>Fabrication</b> : atelier, finitions, contrôle qualité.</span></li>
-          <li><span class="dot"></span><span><b>Pose</b> : installation et mise en service.</span></li>
-          <li><span class="dot"></span><span><b>Entretien</b> : suivi, interventions, reporting (selon contrat).</span></li>
-        </ul>
-        <div class="homeHero__cta" style="margin-top:16px">
-          <a class="btn btn--primary" href="devis.html">Parler de votre projet</a>
-          <a class="btn btn--ghost" href="atelier.html">Découvrir l’atelier</a>
+      <section class="geInsta" aria-label="Aperçu Instagram">
+        <div class="geInsta__head">
+          <div>
+            <h2>Instagram</h2>
+            <p>Un aperçu de nos dernières photos.</p>
+          </div>
+          <a class="btn btn--ghost" href="https://www.instagram.com/gardenevents.fr/" target="_blank" rel="noopener">Voir Instagram →</a>
         </div>
-      </div>
+
+        <div class="geInsta__wrap" data-instatrack>
+          <button class="geInsta__nav left" type="button" aria-label="Précédent">←</button>
+          <div class="geInsta__track">
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/ONEPOINT.jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/MR Lucas 2025.jpeg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/ESCP - PARIS .jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/mur-vegetal-stabilise-feuillages.jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/IMG_1022.JPG')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/IMG_6551.jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/img_3985.jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/img_4034.jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/ESCP - PARIS.jpg')"></div>
+          </div>
+
+          <div class="geInsta__card">
+            <div class="geInsta__img" style="background-image:url('images/Paris 15eme.jpg')"></div>
+          </div>
+          </div>
+          <button class="geInsta__nav right" type="button" aria-label="Suivant">→</button>
+        </div>
+      </section>
+
+      <section id="contact" class="geContact geMaint__grid" style="margin-top:18px">
+        <div class="geMaint__card" style="padding:18px;">
+          <div class="geInsta__head" style="margin-bottom:12px;">
+            <div>
+              <h2>Contact</h2>
+              <p>Envoyez-nous votre demande : nous revenons vers vous rapidement.</p>
+            </div>
+          </div>
+
+          <div class="geContact__chips" aria-label="Contact direct" style="margin-bottom:10px;">
+            <a class="geChip" href="mailto:contact@gardenevents.fr">✉️ contact@gardenevents.fr</a>
+            <a class="geChip" href="tel:+33610237758">📞 06 10 23 77 58</a>
+          </div>
+
+          <form name="contact-ge" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+            <input type="hidden" name="form-name" value="contact-ge" />
+            <p style="display:none"><label>Ne pas remplir : <input name="bot-field" /></label></p>
+
+            <div class="geForm__row">
+              <div>
+                <label class="geFine" style="display:block;margin-bottom:6px;">Nom / Société</label>
+                <input class="geInput" type="text" name="nom" required />
+              </div>
+              <div>
+                <label class="geFine" style="display:block;margin-bottom:6px;">Email</label>
+                <input class="geInput" type="email" name="email" required />
+              </div>
+            </div>
+
+            <div style="margin-top:10px;">
+              <label class="geFine" style="display:block;margin-bottom:6px;">Votre demande</label>
+              <textarea class="geTextarea" name="message" required placeholder="Ville, type de projet, surface, délai, contraintes..."></textarea>
+            </div>
+
+            <button class="btn btn--primary" type="submit" style="width:100%;margin-top:10px;">Envoyer ma demande</button>
+            <p class="geFine geContact__hint">🔒 Vos informations sont utilisées uniquement pour répondre à votre demande.</p>
+          </form>
+        </div>
+
+        <div class="geMaint__card" style="padding:18px;">
+          <div class="geInsta__head" style="margin-bottom:12px;">
+            <div>
+              <h2>Coordonnées</h2>
+              <p>Deux agences — Île-de-France & Grand Ouest</p>
+            </div>
+          </div>
+
+          <div class="geContact__blocks">
+            <div class="geContact__block">
+              <div class="geContact__title">
+                <span class="geBadgeIcon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4.5 8-12a8 8 0 1 0-16 0c0 7.5 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="geContact__kicker">Agence Paris</div>
+                  <div class="geContact__value">10 rue de Penthièvre, 75008 Paris</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="geContact__block">
+              <div class="geContact__title">
+                <span class="geBadgeIcon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4.5 8-12a8 8 0 1 0-16 0c0 7.5 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="geContact__kicker">Agence Grand Ouest</div>
+                  <div class="geContact__value">Mayenne (53) — Atelier & fabrication</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="geContact__lines">
+            <div class="geContact__line">
+              <span class="geIcon geIcon--mail" aria-hidden="true"></span>
+              <span class="geContact__k">Email</span>
+              <a class="geContact__v" href="mailto:contact@gardenevents.fr">contact@gardenevents.fr</a>
+            </div>
+            <div class="geContact__line">
+              <span class="geIcon geIcon--phone" aria-hidden="true"></span>
+              <span class="geContact__k">Téléphone</span>
+              <a class="geContact__v" href="tel:+33610237758">06 10 23 77 58</a>
+            </div>
+            <div class="geContact__line">
+              <span class="geIcon geIcon--ig" aria-hidden="true"></span>
+              <span class="geContact__k">Instagram</span>
+              <a class="geContact__v" href="https://www.instagram.com/gardenevents.fr/" target="_blank" rel="noopener">@gardenevents.fr</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
     </div>
-  </section>
+  </main>
 
-  <section class="homeSection">
-    <div class="wrap">
-      <div class="sectionHead">
-        <h2>Réalisations</h2>
-        <p>Une sélection de projets pour apprécier le niveau de finition et l’intégration à l’architecture.</p>
-      </div>
+  
 
-      <div class="mosaic">
-        <a class="mosaic__big" href="realisations.html" style="background-image:url('images/LECLERC%20DE%20YVETOT.jpg')">
-          <span class="mosaic__tag">Naturel</span>
-          <span class="mosaic__title">Voir toutes les réalisations</span>
-        </a>
-        <a class="mosaic__small" href="realisations.html" style="background-image:url('images/MB%20PACK%20(53).jpg')">
-          <span class="mosaic__tag">Pots</span>
-        </a>
-        <a class="mosaic__small" href="realisations.html" style="background-image:url('images/Citi.jpg')">
-          <span class="mosaic__tag">Intérieur</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="homeSection homeSection--newsletter">
-    <div class="wrap newsletterBox">
-      <div>
-        <h2>La newsletter Garden Events</h2>
-        <p>Chaque mois : inspirations, retours d’expérience, coulisses atelier et tendances de végétalisation haut de gamme.</p>
-      </div>
-      <form class="newsletterForm" name="newsletter" method="post" data-netlify="true">
-        <input type="hidden" name="form-name" value="newsletter" />
-        <input type="email" name="email" placeholder="Votre email professionnel" required>
-        <button class="btn btn--primary" type="submit">Je m’inscris</button>
-        <small>Pas de spam. Désinscription en 1 clic.</small>
-      </form>
-    </div>
-  </section>
-</main>
-<footer class="footer">
-  <div class="wrap">
-    <div class="footerGrid">
-      <div class="footerCol">
-        <img class="footer__logo" src="assets/brand/logo-footer.png" alt="Garden Events"/>
-        <h4>Garden Events</h4>
-        <span>Fabrication & pose — France</span>
-        <span>IDF • Grand Ouest</span>
-        <span>Tél. <a href="tel:+33980658324">09 80 65 83 24</a></span>
-        <span>Email <a href="mailto:atelier@gardenevents.fr">atelier@gardenevents.fr</a></span>
-      </div>
-
-      <div class="footerCol">
-        <h4>Solutions</h4>
-        <a href="solutions-naturels-interieur.html">Naturel • Intérieur</a>
-        <a href="solutions-naturels-interieur-sans-fixation.html">— Sans fixation</a>
-        <a href="solutions-naturels-interieur-avec-fixation.html">— Avec fixation</a>
-        <a href="solutions-naturels-exterieur.html">Naturel • Extérieur</a>
-        <a href="solutions-stabilises.html">Stabilisés</a>
-        <a href="solutions-toiture.html">Toiture végétale</a>
-        <a href="solutions-mobilier.html">Mobilier vivant</a>
-        <a href="solutions-paysagiste-interieur.html">Paysagiste d’intérieur</a>
-        <a href="solutions-amenagement.html">Aménagement paysager</a>
-        <a href="solutions-entretien.html">Entretien & suivi</a>
-        <a href="solutions-location.html">Location végétale</a>
-      </div>
-
-      <div class="footerCol">
-        <h4>Clients & secteurs</h4>
-        <a href="secteur-bureaux.html">Bureaux & sièges sociaux</a>
-        <a href="secteur-hotels.html">Hôtels & hospitality</a>
-        <a href="secteur-retail.html">Retail & centres commerciaux</a>
-        <a href="secteur-industrie.html">Industrie & sites techniques</a>
-        <a href="secteur-collectivites.html">Collectivités & ERP</a>
-        <a href="secteur-architectes-eg.html">Architectes & entreprises générales</a>
-      </div>
-
-      <div class="footerCol">
-        <h4>Atelier</h4>
-        <a href="atelier.html">Fabrication française</a>
-        <a href="atelier.html#be">Bureau d’études</a>
-        <a href="atelier.html#pose">Installation</a>
-        <a href="solutions-entretien.html">Maintenance</a>
-        <a href="realisations.html">Réalisations</a>
-      </div>
-
-      <div class="footerCol">
-        <h4>Légal</h4>
-        <a href="mentions-legales.html">Mentions légales</a> • <a href="faq.html">FAQ</a>
-        <a href="cgv.html">CGV (B2B)</a>
-        <a href="politique-confidentialite.html">Confidentialité</a>
-        <a href="politique-cookies.html">Cookies</a>
-        <a href="plan-du-site.html">Plan du site</a>
-      </div>
-    </div>
-
-    <div class="footerBottom">
-      <div>© <span data-year></span> Garden Events</div>
-      <div><a href="admin/">Admin</a></div>
-    </div>
-  </div>
-</footer>
-<script src="assets/app.js"></script>
+  <script src="assets/app.js"></script>
+  <script>
+    // Insta viewer nav (simple)
+    (function(){
+      const wrap = document.querySelector('[data-instatrack]');
+      if(!wrap) return;
+      const track = wrap.querySelector('.geInsta__track');
+      const prev = wrap.querySelector('.geInsta__nav.left');
+      const next = wrap.querySelector('.geInsta__nav.right');
+      function step(){
+        const card = track.querySelector('.geInsta__card');
+        const gap = 12;
+        return card ? card.getBoundingClientRect().width + gap : 320;
+      }
+      prev && prev.addEventListener('click', ()=> track.scrollBy({left:-step(), behavior:'smooth'}));
+      next && next.addEventListener('click', ()=> track.scrollBy({left: step(), behavior:'smooth'}));
+    })();
+  </script>
 
 <script>
 (function(){
-  const root = document.querySelector('[data-ge-hero-carousel]');
-  if(!root) return;
-
-  const slides = [{'title': 'Murs végétaux premium, pensés pour durer.', 'lead': 'Naturel intérieur & extérieur • Fabrication française • Entretien & suivi'}, {'title': 'Toitures végétales & terrasses vivantes.', 'lead': 'Études, mise en œuvre, sécurité & pérennité des systèmes'}, {'title': 'Paysagiste d’intérieur pour espaces d’exception.', 'lead': 'Scénographies végétales, plantes en hydroculture • Location possible'}, {'title': 'Mobilier vivant & végétalisation en pots.', 'lead': 'Une densité végétale élégante, flexible et budgétairement optimisée'}];
-  const titleEl = root.querySelector('.geHeroCarousel__title');
-  const leadEl = root.querySelector('.geHeroCarousel__lead');
-  const dots = Array.from(root.querySelectorAll('.geHeroCarousel__dot'));
-  let idx = 0;
-  let timer = null;
-
-  function render(i){
-    idx = (i + slides.length) % slides.length;
-    const s = slides[idx];
-    titleEl.textContent = s.title;
-    leadEl.textContent = s.lead;
-    dots.forEach((d,k)=>d.classList.toggle('is-active', k===idx));
-  }
-
-  function start(){
-    stop();
-    timer = setInterval(()=>render(idx+1), 4200);
-  }
-  function stop(){ if(timer) clearInterval(timer); timer=null; }
-
-  dots.forEach((d,k)=>d.addEventListener('click', ()=>{ render(k); start(); }));
-  root.addEventListener('mouseenter', stop);
-  root.addEventListener('mouseleave', start);
-
-  // Ensure first render after DOM is ready
-  render(0);
-  start();
-})();
-</script>
-
-
-<script>
-(function(){
-  const root = document.querySelector('[data-carousel="solutions"]');
-  if(!root) return;
-  const track = root.querySelector('.geCarousel__track');
-  const prev = root.querySelector('.geCarousel__nav--prev');
-  const next = root.querySelector('.geCarousel__nav--next');
-
-  function cardStep(){
-    const card = track.querySelector('.geCarousel__card');
-    if(!card) return 320;
-    const gap = parseFloat(getComputedStyle(track).columnGap || getComputedStyle(track).gap || 16) || 16;
-    return card.getBoundingClientRect().width + gap;
-  }
-
-  function scrollByDir(dir){
-    track.scrollBy({ left: dir * cardStep(), behavior: 'smooth' });
-  }
-
-  prev && prev.addEventListener('click', () => scrollByDir(-1));
-  next && next.addEventListener('click', () => scrollByDir(1));
-
-  // Enable/disable arrows based on scroll position
-  function update(){
-    const max = track.scrollWidth - track.clientWidth - 2;
-    const x = track.scrollLeft;
-    if(prev) prev.disabled = x <= 2;
-    if(next) next.disabled = x >= max;
-    if(prev) prev.style.opacity = prev.disabled ? '0.4' : '1';
-    if(next) next.style.opacity = next.disabled ? '0.4' : '1';
-  }
-  track.addEventListener('scroll', update, { passive:true });
-  window.addEventListener('resize', update);
-  update();
+  document.addEventListener('click', function(e){
+    const a = e.target.closest && e.target.closest('a');
+    if(!a) return;
+    const href = a.getAttribute('href') || '';
+    const isInternal = href.startsWith('/') || href.startsWith('./') || href.startsWith('../') || href.startsWith('#');
+    const allowed = href.startsWith('mailto:') || href.startsWith('tel:') || href.startsWith('http');
+    if(isInternal && !allowed){
+      e.preventDefault();
+      e.stopPropagation();
+    }
+  }, true);
 })();
 </script>
 
